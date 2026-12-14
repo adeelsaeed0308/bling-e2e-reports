@@ -1,1 +1,1 @@
-{"id":"e14c299f18712c427c5375de18b786e5.5bd835b0d6b1d4ada3b9f0db936e82c8","fullName":"authentication/logout.spec.ts:6:3","name":"logout clears session and blocks protected pages","status":"passed","testResultsByEnv":{"default":"ea35fc226486b10c0d07c5b8abdef4b4"}}
+{"id":"e14c299f18712c427c5375de18b786e5.5bd835b0d6b1d4ada3b9f0db936e82c8","fullName":"authentication/logout.spec.ts:6:3","name":"logout clears session and blocks protected pages","status":"passed","testResultsByEnv":{"default":"03174153508495a9bf4290bb3be0aafa"}}
