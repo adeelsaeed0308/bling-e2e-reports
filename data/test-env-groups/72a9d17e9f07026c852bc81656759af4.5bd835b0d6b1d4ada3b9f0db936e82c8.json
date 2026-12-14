@@ -1,1 +1,1 @@
-{"id":"72a9d17e9f07026c852bc81656759af4.5bd835b0d6b1d4ada3b9f0db936e82c8","fullName":"admin/destructive-crud.spec.ts:61:3","name":"promo codes — create → edit → delete","status":"failed","testResultsByEnv":{"default":"71b1526f3845061afd13e598c88ca054"}}
+{"id":"72a9d17e9f07026c852bc81656759af4.5bd835b0d6b1d4ada3b9f0db936e82c8","fullName":"admin/destructive-crud.spec.ts:71:3","name":"promo codes — create → edit → delete","status":"passed","testResultsByEnv":{"default":"4b4323b8c9ad2c932ce560fe084ec5ef"}}

@@ -1,1 +1,1 @@
-{"id":"4f75bca820bbf2a7aca76a0716ed2a6e.5bd835b0d6b1d4ada3b9f0db936e82c8","fullName":"admin/crud-scenarios.spec.ts:135:5","name":"create — fill name + logo then cancel","status":"passed","testResultsByEnv":{"default":"93dc22f21d149b734a430a15025360ba"}}
+{"id":"4f75bca820bbf2a7aca76a0716ed2a6e.5bd835b0d6b1d4ada3b9f0db936e82c8","fullName":"admin/crud-scenarios.spec.ts:135:5","name":"create — fill name + logo then cancel","status":"passed","testResultsByEnv":{"default":"3c688cec83022d904e0a925a33cfaf34"}}

@@ -1,1 +1,1 @@
-{"id":"22891165448366e171decafd220017df.98d0c2c7f720835440c6382ade0d0f21","fullName":"unauthenticated/protected-routes.spec.ts:16:5","name":"unauthenticated user cannot access /wallet","status":"passed","testResultsByEnv":{"default":"fc8355fa243daeab4c6d531b6c575967"}}
+{"id":"22891165448366e171decafd220017df.98d0c2c7f720835440c6382ade0d0f21","fullName":"unauthenticated/protected-routes.spec.ts:16:5","name":"unauthenticated user cannot access /wallet","status":"passed","testResultsByEnv":{"default":"718ac59a3a7ccb47c440a3cea4bd87ad"}}
