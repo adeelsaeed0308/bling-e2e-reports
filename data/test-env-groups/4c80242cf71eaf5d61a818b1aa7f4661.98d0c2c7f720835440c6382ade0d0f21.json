@@ -1,0 +1,1 @@
+{"id":"4c80242cf71eaf5d61a818b1aa7f4661.98d0c2c7f720835440c6382ade0d0f21","fullName":"unauthenticated/protected-routes.spec.ts:16:5","name":"unauthenticated user cannot access /dashboard","status":"passed","testResultsByEnv":{"default":"aa1e75a29f0549801e475646f88a96b9"}}

@@ -1,0 +1,1 @@
+{"id":"328507b57a794269bea50bbcaa12704c.98d0c2c7f720835440c6382ade0d0f21","fullName":"unauthenticated/protected-routes.spec.ts:16:5","name":"unauthenticated user cannot access /admin/products","status":"passed","testResultsByEnv":{"default":"12e8cb3832222bf4834d5d34859f9453"}}

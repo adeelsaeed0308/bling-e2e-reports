@@ -1,0 +1,1 @@
+{"id":"083c5497f9230be97b04b3c852e58921.5bd835b0d6b1d4ada3b9f0db936e82c8","fullName":"authentication/logout.spec.ts:18:3","name":"session persists after refresh while authenticated","status":"passed","testResultsByEnv":{"default":"9a7e076653a0e0de0754752e06313c91"}}
