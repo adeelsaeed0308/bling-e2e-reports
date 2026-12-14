@@ -1,1 +1,1 @@
-{"id":"b03cf2e23aff2a2e0a16097426955c8e.5bd835b0d6b1d4ada3b9f0db936e82c8","fullName":"admin/destructive-crud.spec.ts:101:3","name":"categories — create with logo → delete","status":"passed","testResultsByEnv":{"default":"917d3a7aac439312e9006bf72b6e8846"}}
+{"id":"b03cf2e23aff2a2e0a16097426955c8e.5bd835b0d6b1d4ada3b9f0db936e82c8","fullName":"admin/destructive-crud.spec.ts:114:3","name":"categories — create with logo → delete","status":"passed","testResultsByEnv":{"default":"c2dc0930621c13211fd10d869d24fbb9"}}
